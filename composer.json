@@ -5,13 +5,13 @@
 	"type": "jetpack-library",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-feature-flags": "^0.2.2-alpha",
-		"automattic/jetpack-redirect": "^4.0.2-alpha",
-		"automattic/jetpack-status": "^7.1.5-alpha"
+		"automattic/jetpack-feature-flags": "^0.2.2",
+		"automattic/jetpack-redirect": "^4.0.2",
+		"automattic/jetpack-status": "^7.1.5"
 	},
 	"require-dev": {
-		"automattic/jetpack-logo": "^4.0.5-alpha",
-		"automattic/phpunit-select-config": "^1.0.13-alpha",
+		"automattic/jetpack-logo": "^4.0.5",
+		"automattic/phpunit-select-config": "^1.0.13",
 		"yoast/phpunit-polyfills": "^4.0.0"
 	},
 	"suggest": {
